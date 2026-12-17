@@ -11,7 +11,7 @@
 
 ## 🛡️ About Me
 
-- 🔍 **SOC Analyst (L1)** with 2.5 years of experience in the **financial sector**, working 24/7 shifts on alert triage and incident escalation.
+- 🔍 **SOC Analyst ** with 2.5 years of experience in the **financial sector**, working 24/7 shifts on alert triage and incident escalation.
 - 🎯 Currently growing toward **L2**: detection engineering, threat hunting and incident response.
 - 🧪 I run a **home SOC lab** where I simulate attacks, collect telemetry and write detections mapped to **MITRE ATT&CK**.
 - ✍️ I document what I build and learn on Medium.
